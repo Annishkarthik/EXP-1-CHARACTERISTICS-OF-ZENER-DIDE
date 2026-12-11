@@ -1,8 +1,12 @@
 # EXP-1-CHARACTERISTICS-OF-ZENER-DIDE
+
 Experiment No.: 1
+
 Aim
 To plot the V-I characteristics of Zener Diode.
+
 Apparatus Required
+
 S. No.	Item	Range	Quantity
 1.	Zener diode	Z 5.8 V	1
 2.	Resistor	1 kΩ	1
@@ -11,10 +15,13 @@ S. No.	Item	Range	Quantity
 5.	Dual RPS	(0–30) V	1
 6.	Bread Board	–	1
 7.	Connecting Wires	–	1 bunch
+
 Theory
 Zener diode – The diodes, which are designed to operate in the breakdown region. The other name is avalanche diode. There are two types of breakdown in these diodes, namely avalanche and Zener breakdown. In avalanche breakdown, the conduction in reverse bias is due to avalanche multiplication of charge carriers. In Zener diode, breakdown is due to direct rupture of covalent bonds because of strong electric field. The actual intensity of the electric field strength that produces Zener breakdown voltage determines the breakdown voltage.
 
 Circuit diagram (forward and reverse bias)
+
+<img width="710" height="828" alt="image" src="https://github.com/user-attachments/assets/4f7c6f79-7474-48ae-826c-7cfb257307e2" />
 
 Procedure / simulation reference
 
@@ -33,33 +40,21 @@ Reverse Bias
 10.	The breakdown voltage is noted before the breakdown and connection is changed such that lower range ammeter is included in the circuit.
 11.	Graph is drawn between Vr and Ir.
 12.	The reverse conduction region is extended to meet at a point. The value at this point is Vrb.
+    
 Observation Table
 Forward Bias	Reverse Bias
-Voltage (V)	Current (mA)	Voltage (V)	Current (mA)
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
+
+<img width="840" height="752" alt="image" src="https://github.com/user-attachments/assets/f805699b-e431-48d1-8290-44264e634c1f" />
+
 Formula
 Forward Resistance:  RF = ΔVF / ΔIF  (Ω)
 Reverse Resistance:  RR = ΔVR / ΔIR  (Ω)
+
 Calculation
 Forward Resistance:
 RF = [(0.74 − 0.73) / (3.30 − 2.53)] × 10³ ≈ 12 Ω
 Reverse Resistance:
 RR = [(5.12 − 5.11) / (1.87 − 1.37)] × 10³ = 20 Ω
+
 Result
 Thus the Zener diode characteristics were studied.
